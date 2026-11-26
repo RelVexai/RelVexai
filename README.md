@@ -117,7 +117,7 @@ Open to data analysis and bioinformatics roles and internships.
 
 **DataCamp**, 2026: Intermediate Python (July).
 
-**Microsoft PL-300T00-A**, Power BI Data Analyst: course completed.
+**Microsoft PL-300T00-A**, Power BI Data Analyst: in progress.
 
 ---
 
